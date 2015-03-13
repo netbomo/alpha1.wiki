@@ -1,5 +1,11 @@
-Welcome to the alpha1 wiki!
+Welcome on the wind shield's wiki!
 
-This wiki's here to talk on the developpement of this projet and in the futur, put some help on how to install and use it.
+Here we talk on the development of this project and in the future, put help on how to install and use it.
 
+## Captors
 
+## Data
+
+## Visualizations
+
+## Use it in reals conditions
